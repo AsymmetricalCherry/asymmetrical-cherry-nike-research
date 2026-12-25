@@ -1,0 +1,8 @@
+business_region,fy2024_revenue_usd_bn,fy2026_revenue_usd_bn,change_usd_bn,source_ids,classification,notes
+North America,21.396,20.511,-0.885,S3,company_reported_and_calculated,Regional revenue change; not causal attribution
+EMEA,13.607,12.572,-1.035,S3,company_reported_and_calculated,Regional revenue change; not causal attribution
+Greater China,7.545,5.847,-1.698,S3,company_reported_and_calculated,Regional revenue change; not causal attribution
+Asia Pacific & Latin America,6.729,6.243,-0.486,S3,company_reported_and_calculated,Regional revenue change; not causal attribution
+Converse,2.082,1.174,-0.908,S3,company_reported_and_calculated,Reportable segment revenue change
+Global Brand Divisions & Corporate,0.003,0.051,0.048,S3,company_reported_and_calculated,Net corporate line; positive offset
+TOTAL,51.362,46.398,-4.964,S3,company_reported_and_calculated,Reconciles to consolidated revenue change

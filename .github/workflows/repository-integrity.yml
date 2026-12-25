@@ -1,0 +1,30 @@
+name: Repository integrity
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild SQLite from CSV source files
+        run: python data/build_database.py
+
+      - name: Validate repository data and calculations
+        run: python scripts/validate_repository.py
+
+      - name: Check manifest hashes and inventory
+        run: python scripts/refresh_manifest.py --check
+
+      - name: Ensure the committed database was already rebuilt
+        run: git diff --exit-code -- data/nike_research.sqlite

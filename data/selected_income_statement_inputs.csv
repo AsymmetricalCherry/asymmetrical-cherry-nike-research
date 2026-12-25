@@ -1,0 +1,7 @@
+fiscal_year,revenue_usd_bn,gross_profit_usd_bn,selling_admin_expense_usd_bn,derived_gross_profit_less_sga_usd_bn,net_income_usd_bn,gross_margin_pct,source_ids,classification,notes
+FY2021,44.538,19.962,13.025,6.937,5.727,44.8,S1,company_reported_and_calculated,Derived subtotal = gross profit less S&A; not Nike-defined EBIT
+FY2022,46.710,21.479,14.804,6.675,6.046,46.0,S1,company_reported_and_calculated,Derived subtotal = gross profit less S&A; gross margin and expenses from FY2022 filing
+FY2023,51.217,,,,5.070,,S2,company_reported,Gross profit and S&A not included in this curated dataset
+FY2024,51.362,,,,5.700,,S2;S3,company_reported,Gross profit and S&A not included in this curated dataset
+FY2025,46.309,,,,3.219,,S3,company_reported,Gross profit and S&A not included in this curated dataset
+FY2026,46.398,19.911,16.114,3.797,3.108,,S3,company_reported_and_calculated,Derived subtotal = gross profit less S&A; not Nike-defined EBIT

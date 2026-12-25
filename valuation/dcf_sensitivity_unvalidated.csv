@@ -1,0 +1,10 @@
+wacc,terminal_growth,implied_value_usd_per_share,model_reference,status,notes
+0.08,0.02,41.65,DCF-02,unvalidated,Archived sensitivity from later written FCFF build
+0.08,0.025,44.99,DCF-02,unvalidated,Archived sensitivity from later written FCFF build
+0.08,0.03,49.01,DCF-02,unvalidated,Archived sensitivity from later written FCFF build
+0.085,0.02,38.13,DCF-02,unvalidated,Archived sensitivity from later written FCFF build
+0.085,0.025,40.91,DCF-02,unvalidated,Central matrix cell differs by $0.01 from separately recorded model output of $40.92; preserve as version/rounding discrepancy
+0.085,0.03,44.19,DCF-02,unvalidated,Archived sensitivity from later written FCFF build
+0.09,0.02,35.12,DCF-02,unvalidated,Archived sensitivity from later written FCFF build
+0.09,0.025,37.46,DCF-02,unvalidated,Archived sensitivity from later written FCFF build
+0.09,0.03,40.19,DCF-02,unvalidated,Archived sensitivity from later written FCFF build

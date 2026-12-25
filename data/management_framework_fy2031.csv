@@ -1,0 +1,10 @@
+period,metric,value,value_unit,scope,source_ids,classification,notes
+FY2027 outlook,Revenue growth,High-single-digit decline,qualitative,Consolidated,S5;S6,management_outlook,Company outlook; not converted into an exact company range
+FY2027 outlook,Adjusted operating margin,Approximately 6,percent,Consolidated,S6,management_outlook,Management outlook
+FY2031 framework,Incremental annual revenue,5,USD_bn,Relative to FY2027 base,S4,management_target,Management framework; not achieved result and not a ceiling
+FY2031 framework,Revenue contribution,4,USD_bn,Performance Sports,S4,management_target,Management target contribution
+FY2031 framework,Revenue contribution,1,USD_bn,Nike Sportswear including Jordan and Converse,S4,management_target,Management target contribution
+FY2031 framework,Operating margin,12-14,percent,Consolidated,S4,management_target,Management target range
+FY2031 framework,Share of growth from priority countries,Approximately 90,percent,23 priority countries,S4,management_target,Management statement
+Converse FY2028,Return to growth,Target,qualitative,Converse,S4,management_target,Management target; not an achieved result
+Converse FY2031,Revenue ambition,Greater than 1,USD_bn,Converse,S4,management_target,Management ambition; not guaranteed

@@ -1,0 +1,9 @@
+fiscal_year,metric,value,value_unit,source_ids,classification,formula_or_notes
+FY2026,Cash provided by operations,2.868,USD_bn,S3,company_reported,Operating cash flow
+FY2026,Capital expenditures,0.684,USD_bn,S3,company_reported,Capital expenditures
+FY2026,Free cash flow (CFO less capex),2.184,USD_bn,S3,calculated,"2.868 - 0.684; simple CFO-less-capex measure, not DCF FCFF"
+FY2026,Dividends paid,2.407,USD_bn,S3,company_reported,Cash dividends paid
+FY2026,Cash and short-term investments,7.088,USD_bn,S3,company_reported,Cash and short-term investments
+FY2026,Current and long-term debt,6.863,USD_bn,S3,company_reported,Combined current and long-term debt from reviewed balance sheet summary
+FY2026,Net financial cash,0.225,USD_bn,S3,calculated,7.088 - 6.863; excludes lease liabilities
+FY2026,Lease liabilities,3.026,USD_bn,S3,company_reported,Lease liabilities; shown separately

@@ -1,0 +1,8 @@
+period,segment,metric,value,value_unit,source_ids,classification,notes
+FY2024,Converse,Revenue,2.082,USD_bn,S3,company_reported,Reportable segment revenue
+FY2026,Converse,Revenue,1.174,USD_bn,S3,company_reported,Reportable segment revenue
+FY2024,Converse,Segment EBIT,0.474,USD_bn,S3,company_reported,Segment EBIT; not cash flow
+FY2026,Converse,Segment EBIT,0.018,USD_bn,S3,company_reported,Segment EBIT; not cash flow
+Q2 FY2027,Converse,Revenue,0.218,USD_bn,S5,company_reported,Quarter ended 2026-11-30
+Q2 FY2027,Converse,Segment EBIT,-0.005,USD_bn,S5,company_reported,Quarterly segment EBIT loss; not cash flow
+H1 FY2027,Converse,Segment EBIT,0.018,USD_bn,S5;S6,company_reported,First-half segment EBIT remained positive; not cash flow

@@ -1,0 +1,13 @@
+calculation,formula,result,result_unit,period,source_ids,classification,caveat
+Share-price drawdown,1-(33.29/177.51),81.2,percent,2021-11-05 to 2026-12-24,S8;S9;S10,calculated,Price-only; dividends excluded; not total shareholder return
+Revenue decline,((46.398/51.362)-1)*100,-9.7,percent,FY2024 to FY2026,S2;S3,calculated,Different period from share-price drawdown
+Net income decline,((3.108/6.046)-1)*100,-48.6,percent,FY2022 to FY2026,S1;S3,calculated,Net income peak was FY2022
+Derived operating subtotal FY2021,19.962-13.025,6.937,USD_bn,FY2021,S1,calculated,Gross profit less S&A; not Nike-defined EBIT
+Derived operating subtotal FY2026,19.911-16.114,3.797,USD_bn,FY2026,S3,calculated,Gross profit less S&A; not Nike-defined EBIT
+Greater China plus Converse share of revenue decline,(1.698+0.908)/4.964*100,52.5,percent,FY2024 to FY2026,S3,calculated,Revenue bridge contribution; not causal attribution
+Rest of bridge net share of revenue decline,(4.964-2.606)/4.964*100,47.5,percent,FY2024 to FY2026,S3,calculated,Includes regional declines and corporate offset
+NIKE Direct revenue change,((19.477/22.351)-1)*100,-12.9,percent,FY2024 to FY2026,S3,calculated,Reported channel revenue
+Wholesale revenue change,((26.758/28.856)-1)*100,-7.3,percent,FY2024 to FY2026,S3,calculated,Reported channel revenue
+CFO less capex,2.868-0.684,2.184,USD_bn,FY2026,S3,calculated,Simple free cash flow measure; not FCFF from DCF
+FY2031 illustrative revenue (7% FY2027 decline),(46.398*0.93)+5,48.150,USD_bn,FY2031 illustrative scenario,S3;S4;S5,calculated,"7% is our interpretation of high-single-digit outlook, not Nike guidance"
+FY2031 illustrative revenue (9% FY2027 decline),(46.398*0.91)+5,47.222,USD_bn,FY2031 illustrative scenario,S3;S4;S5,calculated,"9% is our interpretation of high-single-digit outlook, not Nike guidance"

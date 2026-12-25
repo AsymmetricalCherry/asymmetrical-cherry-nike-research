@@ -1,0 +1,7 @@
+fiscal_year,fiscal_year_end,revenue_usd_bn,net_income_usd_bn,source_ids,classification,notes
+FY2021,2021-05-31,44.538,5.727,S1,company_reported,Revenue and net income from FY2022 Form 10-K comparative statements
+FY2022,2022-05-31,46.710,6.046,S1,company_reported,Revenue and net income from FY2022 Form 10-K
+FY2023,2023-05-31,51.217,5.070,S2,company_reported,Revenue and net income from FY2024 Form 10-K comparative statements
+FY2024,2024-05-31,51.362,5.700,S2;S3,company_reported,Revenue peak in reviewed FY2021-FY2026 period
+FY2025,2025-05-31,46.309,3.219,S3,company_reported,From FY2026 Form 10-K comparative statements
+FY2026,2026-05-31,46.398,3.108,S3,company_reported,Revenue remained below FY2024 high

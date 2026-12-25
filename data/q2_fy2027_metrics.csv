@@ -1,0 +1,19 @@
+period,metric,geography_or_channel,value,value_unit,yoy_change_pct,source_ids,classification,notes
+Q2 FY2027,Revenue,Consolidated,11.023,USD_bn,-11,S5,company_reported,Quarter ended 2026-11-30; reported change
+Q2 FY2027,Gross margin,Consolidated,40.8,percent,0.2,S5,company_reported,20 basis points higher year on year; yoy_change_pct is percentage-point change for this row
+Q2 FY2027,Operating income,Consolidated,0.820,USD_bn,-18,S5,company_reported,Reported operating income
+Q2 FY2027,Net income,Consolidated,0.543,USD_bn,-31,S5,company_reported,Reported net income
+Q2 FY2027,Revenue,NIKE Brand wholesale,6.6,USD_bn,-12,S5,company_reported,Rounded company disclosure
+Q2 FY2027,Revenue,NIKE Direct,4.2,USD_bn,-9,S5,company_reported,Rounded company disclosure
+Q2 FY2027,Revenue,NIKE Digital,,USD_bn,-13,S5,company_reported,Percentage disclosed; revenue amount not populated
+Q2 FY2027,Revenue,Owned stores,,USD_bn,-4,S5,company_reported,Percentage disclosed; revenue amount not populated
+Q2 FY2027,Revenue,North America,5.210,USD_bn,-8,S5,company_reported,Regional revenue
+Q2 FY2027,Revenue,EMEA,2.975,USD_bn,-12,S5,company_reported,Regional revenue
+Q2 FY2027,Revenue,Greater China,1.014,USD_bn,-29,S5,company_reported,Reported currency change; currency-neutral decline was 32%
+Q2 FY2027,Revenue,APAC & LATAM,1.614,USD_bn,-3,S5,company_reported,Regional revenue
+Q2 FY2027,Revenue,Converse,0.218,USD_bn,-27,S5,company_reported,Reportable segment revenue
+Q2 FY2027,Segment EBIT,Converse,-0.005,USD_bn,,S5,company_reported,Quarterly segment EBIT loss; EBIT is not cash flow
+Q2 FY2027,Performance Sports growth,NIKE Brand,Flat,qualitative,,S6,management_statement,Management described the category as essentially flat on a currency-neutral basis
+Q2 FY2027,Revenue growth,Nike Sportswear,,percent,-16,S6,management_statement,Year-on-year category decline as stated on earnings call
+Q2 FY2027,Revenue growth,Jordan,,percent,-13,S6,management_statement,Year-on-year category decline as stated on earnings call
+Q2 FY2027,Greater China revenue growth,Greater China,,percent,-32,S6,management_statement,Currency-neutral decline stated on earnings call; differs from reported -29%
