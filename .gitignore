@@ -1,0 +1,36 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Temporary, backup and log files
+*.tmp
+*.log
+*.bak
+
+# SQLite transient files (the main .sqlite research database remains tracked)
+*-journal
+*-wal
+*-shm
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm

@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.2",
+  "repository": "asymmetrical-cherry-nike-research",
+  "publisher": "Asymmetrical Cherry",
+  "company": "NIKE, Inc.",
+  "ticker": "NKE",
+  "research_cutoff": "2026-12-25",
+  "manifest_generated": "2026-12-25",
+  "currency": "USD",
+  "dataset_format": [
+    "CSV",
+    "SQLite",
+    "Markdown",
+    "SQL",
+    "Python",
+    "JSON",
+    "YAML"
+  ],
+  "status": "final Substack manuscript included; social drafts segregated; DCF outputs unvalidated",
+  "counts": {
+    "file_count_excluding_manifest": 37,
+    "data_csv_files": 11,
+    "data_csv_rows_excluding_headers": 78,
+    "sqlite_tables": 11,
+    "sqlite_rows": 78,
+    "source_register_records": 13,
+    "archived_dcf_model_records": 2,
+    "social_draft_files": 2,
+    "superseded_editorial_files": 1
+  },
+  "database": {
+    "file": "data/nike_research.sqlite",
+    "source_of_truth": "data/*.csv",
+    "schema": "data/schema.sql",
+    "builder": "data/build_database.py",
+    "sync_status": "CSV headers, column order, row order, values and blank strings match SQLite exactly",
+    "sqlite_tables_and_rows": {
+      "annual_financials": 6,
+      "cash_flow_and_balance_sheet_fy2026": 8,
+      "channel_revenue_fy2024_fy2026": 2,
+      "converse_segment_results": 7,
+      "franchise_concentration": 1,
+      "key_calculations": 12,
+      "management_framework_fy2031": 9,
+      "q2_fy2027_metrics": 18,
+      "revenue_bridge_fy2024_fy2026": 7,
+      "selected_income_statement_inputs": 6,
+      "share_price_endpoints": 2
+    },
+    "column_storage": "TEXT by design"
+  },
+  "fiscal_year_coverage": {
+    "annual_financials": [
+      "FY2021",
+      "FY2022",
+      "FY2023",
+      "FY2024",
+      "FY2025",
+      "FY2026"
+    ],
+    "revenue_bridge": "FY2024 to FY2026",
+    "channel_revenue": "FY2024 to FY2026",
+    "quarterly_metrics": "Q2 FY2027 (quarter ended 2026-11-30)",
+    "converse_segment_results": [
+      "FY2024",
+      "FY2026",
+      "Q2 FY2027",
+      "H1 FY2027"
+    ],
+    "management_framework": [
+      "FY2027 outlook",
+      "FY2031 framework"
+    ]
+  },
+  "row_counts_by_data_csv": {
+    "annual_financials.csv": 6,
+    "cash_flow_and_balance_sheet_fy2026.csv": 8,
+    "channel_revenue_fy2024_fy2026.csv": 2,
+    "converse_segment_results.csv": 7,
+    "franchise_concentration.csv": 1,
+    "key_calculations.csv": 12,
+    "management_framework_fy2031.csv": 9,
+    "q2_fy2027_metrics.csv": 18,
+    "revenue_bridge_fy2024_fy2026.csv": 7,
+    "selected_income_statement_inputs.csv": 6,
+    "share_price_endpoints.csv": 2
+  },
+  "valuation_status": {
+    "DCF-01_output_usd_per_share": 38.53,
+    "DCF-02_output_usd_per_share": 40.92,
+    "status": "Archived_unvalidated; outputs are model iterations, not independent validated valuations",
+    "sensitivity_file": "valuation/dcf_sensitivity_unvalidated.csv",
+    "publication_use": "Internal audit trail only; do not present as fair value, range or target price"
+  },
+  "final_substack_manuscript": "content/substack_article.md",
+  "draft_files": [
+    "drafts/social/instagram_carousel_copy_draft.md",
+    "drafts/social/x_thread_draft.md"
+  ],
+  "manifest_inventory_scope": "All deliverable repository files except repository_manifest.json itself; local/runtime/editor/temp artefacts ignored by repository hygiene rules are excluded.",
+  "file_inventory": [
+    {
+      "path": ".github/workflows/repository-integrity.yml",
+      "bytes": 755,
+      "sha256": "a8497cdec2b337645eb463e82cd17198040df5cc331058cb0b8402eb9ced9614"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 416,
+      "sha256": "fd694a76521df191a8fa6e2c470d200b78c22bbf5d24675f6127d3c30bfdf605"
+    },
+    {
+      "path": "GITHUB_PUBLISHING.md",
+      "bytes": 795,
+      "sha256": "8f6dd1df062d1c0d9a7f41d8d27a6823862c7176c8175e3a99e6ddb3518fbb16"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8701,
+      "sha256": "c7f5248b367346e5ed9476e2ed1970ce91cc421b9264ae1f01fa53143afb38a1"
+    },
+    {
+      "path": "archive/superseded/substack_article_previously_reviewed_draft.md",
+      "bytes": 29147,
+      "sha256": "f2e13dd2aa91311292d1b1975e2e51c4aca3c44ab631b42a06c126d8e8428f89"
+    },
+    {
+      "path": "content/README.md",
+      "bytes": 540,
+      "sha256": "56c69f80eaaeff961d542532310a79a7321dfccff79000e12cdff6972fcc17ac"
+    },
+    {
+      "path": "content/substack_article.md",
+      "bytes": 16909,
+      "sha256": "1d5624af7d0d214ce9665a0914c62321b3ea04baeadc99e36375feeb4af163d8"
+    },
+    {
+      "path": "data/DATABASE_README.md",
+      "bytes": 2747,
+      "sha256": "463488b364c08a86ba7193bee5b360d50e4c32bd93b7e5b9c40805fb08c0f0e8"
+    },
+    {
+      "path": "data/annual_financials.csv",
+      "bytes": 709,
+      "sha256": "0f2cc24485a79b4a9a260f33f0570e338e7c815fe147e27adbe69b2b30530532"
+    },
+    {
+      "path": "data/build_database.py",
+      "bytes": 4032,
+      "sha256": "212af28751083890a9742414dbb28f7c21e1f1db5e8030c23ffb0aa292dbf7a8"
+    },
+    {
+      "path": "data/cash_flow_and_balance_sheet_fy2026.csv",
+      "bytes": 892,
+      "sha256": "fd800e633a05a3d87797f04f543740444b73605af606bc4ccd9b7d5597c9415a"
+    },
+    {
+      "path": "data/channel_revenue_fy2024_fy2026.csv",
+      "bytes": 303,
+      "sha256": "1023f75c267bb0c153ca2a0e84acac230e3c0c6f8e3d1a7a9718d0a3453471b3"
+    },
+    {
+      "path": "data/converse_segment_results.csv",
+      "bytes": 746,
+      "sha256": "9e5aa7fa63fb8a5a205ab9b93decda326d381550b273c253fc628e3496267e87"
+    },
+    {
+      "path": "data/franchise_concentration.csv",
+      "bytes": 338,
+      "sha256": "e60805102af13347dacd7b1a46f21b4ffd5dd083e0bdaa69dd7573e00e0e1c97"
+    },
+    {
+      "path": "data/key_calculations.csv",
+      "bytes": 1836,
+      "sha256": "fdd83b253036b28a0fb140d8cff944c0aaa091ea45ca7ffb14efe7053a0445cc"
+    },
+    {
+      "path": "data/management_framework_fy2031.csv",
+      "bytes": 1271,
+      "sha256": "bc9f9686fcaf99d80a5fe3d5663e0f277a33f029cd9b9248e3c17f0e261c2651"
+    },
+    {
+      "path": "data/nike_research.sqlite",
+      "bytes": 49152,
+      "sha256": "e17edcc019a5c15485f3e9b538c5bd592a0e56c0a20e405b2aade8f4acb20867"
+    },
+    {
+      "path": "data/q2_fy2027_metrics.csv",
+      "bytes": 2189,
+      "sha256": "fd4499a3cd1dbb1b51aec792bad6714ae5c88c945172679de2d89abd3e68bae8"
+    },
+    {
+      "path": "data/revenue_bridge_fy2024_fy2026.csv",
+      "bytes": 905,
+      "sha256": "791f19ef6cca685ea557abb936c825fe02229cddfef8746ab8f0547d21dee4cc"
+    },
+    {
+      "path": "data/schema.sql",
+      "bytes": 2838,
+      "sha256": "294a0a0c9fcbd0431b0b0ebab645b21199db083f97aceeb0d9f049d6d4361b1b"
+    },
+    {
+      "path": "data/selected_income_statement_inputs.csv",
+      "bytes": 947,
+      "sha256": "595a46213f37b9eaa163c71b12c55135b69daf5b6803cb90882573a26df18f71"
+    },
+    {
+      "path": "data/share_price_endpoints.csv",
+      "bytes": 316,
+      "sha256": "2fc6c88ed64d29eb01daea5c64b23b8de7e287ecf83486d88968697e072a6f40"
+    },
+    {
+      "path": "docs/data_dictionary.md",
+      "bytes": 4779,
+      "sha256": "1fb74a0c6222f0d0bf72734e3e392bcb46126e3b271829965440ae8e655ce3df"
+    },
+    {
+      "path": "docs/fact_check_and_calculation_log.md",
+      "bytes": 9970,
+      "sha256": "ff6e3b1f1f9c9c680521668f8bb378ce3b0541bacf744aa580f9c177148a603c"
+    },
+    {
+      "path": "docs/methodology.md",
+      "bytes": 6149,
+      "sha256": "05d2c2cf4c3e55e019491303c92547022344e04842f801fdd98b729420e5fe06"
+    },
+    {
+      "path": "docs/repository_audit.md",
+      "bytes": 6153,
+      "sha256": "81bd005295cd13a9b548d9ae65171b7d2250a1afd264cb71cffe0265224fd94e"
+    },
+    {
+      "path": "docs/research_boundaries.md",
+      "bytes": 1934,
+      "sha256": "9ad5fa99d373da8f9fa0108ea5696df0cb4b1220fc25e184aef905c9c82f059f"
+    },
+    {
+      "path": "docs/source_verification_2026-12-25.md",
+      "bytes": 4115,
+      "sha256": "22adc54f115b37ad06351307bb3b833b2f65bb131c248d78a51f26240810d4f1"
+    },
+    {
+      "path": "drafts/README.md",
+      "bytes": 651,
+      "sha256": "062ae618a42bcfdaf8cc6977b772bd49cbb89d99c6f2d36cd709c1934f9145c5"
+    },
+    {
+      "path": "drafts/social/instagram_carousel_copy_draft.md",
+      "bytes": 3498,
+      "sha256": "8cb796a669846f32bca95a7bc65337717642827877db738f3073aea80dc378fe"
+    },
+    {
+      "path": "drafts/social/x_thread_draft.md",
+      "bytes": 3188,
+      "sha256": "82297f4ca0219c61717cc5ba20925be030c2b05b0d2bc17ee3aec1546ebfb6c8"
+    },
+    {
+      "path": "scripts/refresh_manifest.py",
+      "bytes": 7452,
+      "sha256": "6e4df09d03726c7ea79c9b2a7c068e8a0190854551c73bcf0c37d78e36642603"
+    },
+    {
+      "path": "scripts/validate_repository.py",
+      "bytes": 9934,
+      "sha256": "98dc6ebf64af6bbf0e4c138109d640b3b19e90c173c20b2114253d3d8c0b1fea"
+    },
+    {
+      "path": "sources/source_register.csv",
+      "bytes": 6541,
+      "sha256": "2f31f933675fd84e708938a717e9ebecbdb1cf70a18f4f22e6c4465bcbd19a1a"
+    },
+    {
+      "path": "valuation/DCF_model_review.md",
+      "bytes": 3400,
+      "sha256": "a3f4f1253d2e5261e9bd29e5ce4faa8c975deadf4b332b8f73bbe4388b2b9a42"
+    },
+    {
+      "path": "valuation/dcf_model_register.csv",
+      "bytes": 1146,
+      "sha256": "f108aa309cb3775335bc713b90c4d65aeff5eabc2befba038db257776d826b83"
+    },
+    {
+      "path": "valuation/dcf_sensitivity_unvalidated.csv",
+      "bytes": 934,
+      "sha256": "fe8cde90c8c8a316fe13b9dd6b7bb546fe7fee4b2236ade1db3cbae7557b7059"
+    }
+  ]
+}
